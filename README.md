@@ -5,15 +5,16 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Vitor Ladeia Sepulveda
+- Matricula: 914582
 
 ## Prints do console do navegador
 
 <<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
-
+<img src="public/Titulos.jpg">
 <<  COLOQUE A IMAGEM - CÁLCULO DE MÉDIAS - AQUI >>
-
+<img src="public/media.jpg">
 <<  COLOQUE A IMAGEM - RESUMO DE VERIFICAÇÕES (SOME E EVERY) - AQUI >>
-
+<img src="public/catalogo.jpg">
 <<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+<img src="public/html.jpg">
